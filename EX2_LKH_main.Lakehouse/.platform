@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
     "type": "Lakehouse",
-    "displayName": "First_lkh"
+    "displayName": "EX2_LKH_main"
   },
   "config": {
     "version": "2.0",
-    "logicalId": "79e71a6e-ac14-bbe2-432c-ceaf073a14cc"
+    "logicalId": "37fec256-e3b9-8b63-4010-b2095c733823"
   }
 }
